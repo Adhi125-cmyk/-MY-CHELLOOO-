@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080611">
+  <meta name="description" content="YOU & ME — A Love Beyond the Stars">
+  <title>YOU & ME — A Love Beyond the Stars 💞</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <section class="intro" id="intro">
+    <div class="intro-heart">♡</div>
+    <p class="eyebrow">A LITTLE UNIVERSE, JUST FOR YOU</p>
+    <h1>Somewhere between<br>millions of stars...</h1>
+    <p class="intro-line">I found my person. <span>❤️</span></p>
+    <button class="glow-button" id="enterBtn">ENTER OUR UNIVERSE <span>✦</span></button>
+    <small>MADE OF MEMORIES · HELD BY LOVE</small>
+  </section>
+
+  <main id="mainSite" class="hidden">
+    <nav class="nav">
+      <a class="brand" href="#home">YOU <i>♡</i> ME</a>
+      <div class="nav-links"><a href="#story">Our story</a><a href="#gallery">Memories</a><a href="#letter">A letter</a><a href="#forever">Forever</a></div>
+      <button class="music-button" id="musicToggle" aria-label="Play or pause music">♫ <span id="musicLabel">Music</span></button>
+    </nav>
+
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">TO MY FAVOURITE HUMAN</p>
+        <h1>YOU <em>&</em> ME <span>♥</span></h1>
+        <p class="hero-sub">Out of all the people in this world,<br>my heart found its home in you.</p>
+        <div class="type-line"><span id="typewriter"></span><b></b></div>
+        <a class="scroll-link" href="#story">SCROLL TO DISCOVER <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="big-heart">♥</div>
+        <span class="float-heart one">♥</span><span class="float-heart two">♡</span><span class="float-heart three">♥</span>
+        <span class="star star-one">✦</span><span class="star star-two">✧</span><span class="star star-three">✦</span>
+      </div>
+      <div class="hero-foot"><span>01 / OUR LITTLE UNIVERSE</span><span>IN EVERY UNIVERSE, YOU.</span></div>
+    </section>
+
+    <section class="section photo-section" id="story">
+      <div class="section-heading reveal"><p class="eyebrow">THE HEART OF OUR STORY</p><h2>My favourite world<br>is <em>right here.</em></h2><p class="muted">One photograph. A thousand feelings.</p></div>
+      <button class="main-photo-frame reveal" id="mainPhotoBtn" aria-label="Open our favourite photograph">
+        <span class="photo-halo"></span><img src="assets/couple_display.jpg" alt="Our favourite photograph together" class="main-photo">
+        <span class="photo-tag">MY FAVOURITE PLACE ♡</span>
+      </button>
+      <p class="photo-quote reveal">“Every picture has a story.<br>But this one holds my favourite world.” <span>❤️</span></p>
+    </section>
+
+    <section class="section languages-section">
+      <div class="section-heading reveal"><p class="eyebrow">ONE FEELING, A THOUSAND WAYS</p><h2>Different languages.<br><em>One feeling.</em> ❤️</h2></div>
+      <div class="language-grid">
+        <div class="language-card"><small>ENGLISH</small><b>I LOVE YOU</b><span>♥</span></div>
+        <div class="language-card"><small>KANNADA</small><b>ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ</b><span>♥</span></div>
+        <div class="language-card"><small>HINDI</small><b>मुझे तुमसे प्यार है</b><span>♥</span></div>
+        <div class="language-card"><small>TAMIL</small><b>நான் உன்னை காதலிக்கிறேன்</b><span>♥</span></div>
+        <div class="language-card"><small>TELUGU</small><b>నేను నిన్ను ప్రేమిస్తున్నాను</b><span>♥</span></div>
+        <div class="language-card"><small>SPANISH</small><b>Te amo</b><span>♥</span></div>
+        <div class="language-card"><small>FRENCH</small><b>Je t'aime</b><span>♥</span></div>
+        <div class="language-card"><small>GERMAN</small><b>Ich liebe dich</b><span>♥</span></div>
+        <div class="language-card"><small>KOREAN</small><b>사랑해</b><span>♥</span></div>
+        <div class="language-card"><small>JAPANESE</small><b>愛してる</b><span>♥</span></div>
+        <div class="language-card"><small>CHINESE</small><b>我爱你</b><span>♥</span></div>
+        <div class="language-card"><small>ITALIAN</small><b>Ti amo</b><span>♥</span></div>
+      </div>
+      <p class="language-promise reveal">However many ways the world says love,<br><em>my heart says your name, Shaluuuu.</em></p>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading reveal"><p class="eyebrow">LITTLE PIECES OF FOREVER</p><h2>Every moment with you<br>is my <em>favourite memory.</em></h2></div>
+      <div class="memory-grid">
+        <button class="memory-card" data-image="assets/memory1.jpg"><img src="assets/memory1.jpg" alt="A special memory"><span>The moment I wish I could relive.</span></button>
+        <button class="memory-card" data-image="assets/memory2.jpg"><img src="assets/memory2.jpg" alt="A special memory"><span>My favourite smile in the universe.</span></button>
+        <button class="memory-card" data-image="assets/memory3.jpg"><img src="assets/memory3.jpg" alt="A special memory"><span>Little moments, endless happiness.</span></button>
+        <button class="memory-card" data-image="assets/memory4.jpg"><img src="assets/memory4.jpg" alt="A special memory"><span>A memory my heart won't forget.</span></button>
+        <button class="memory-card" data-image="assets/memory5.jpg"><img src="assets/memory5.jpg" alt="A special memory"><span>With you, everything feels right.</span></button>
+        <button class="memory-card" data-image="assets/memory6.jpg"><img src="assets/memory6.jpg" alt="A special memory"><span>One story. Two hearts. Forever.</span></button>
+      </div>
+    </section>
+
+    <section class="section reasons-section">
+      <div class="section-heading reveal"><p class="eyebrow">A NEVER-ENDING LIST</p><h2>1000 reasons,<br><em>but here are a few.</em> ❤️</h2></div>
+      <div class="reasons-grid">
+        <article class="reason-card">♡ <p>Your beautiful smile.</p></article><article class="reason-card">✦ <p>The way you make me laugh.</p></article>
+        <article class="reason-card">♡ <p>Your little habits.</p></article><article class="reason-card">✦ <p>Your beautiful heart.</p></article>
+        <article class="reason-card">♡ <p>The happiness you bring.</p></article><article class="reason-card">✦ <p>The comfort of your presence.</p></article>
+        <article class="reason-card">♡ <p>You make ordinary days special.</p></article><article class="reason-card">✦ <p>Simply because you are YOU.</p></article>
+      </div>
+      <div class="million-card reveal">And even if I had a million more reasons,<br><em>I would still never run out.</em></div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal"><p class="eyebrow">SOMETHING FROM MY HEART</p><h2>A little letter<br><em>for you, Chello.</em></h2></div>
+      <button class="envelope" id="openLetter" aria-label="Open your love letter">
+        <span class="envelope-flap"></span><span class="envelope-heart">♥</span><span class="envelope-label">OPEN MY HEART</span>
+      </button>
+      <article class="letter-paper" id="letterPaper" aria-hidden="true">
+        <button class="letter-close" id="closeLetter" aria-label="Close letter">×</button>
+        <p class="script">Hi, Chellooooo 🥰💋...</p>
+        <p>Sometimes I wonder how one person can make such a huge difference in someone's life.</p>
+        <p>You make my ordinary days feel special. Your smile can make my worst days better, and even the smallest moments with you become memories I want to keep forever.</p>
+        <p>I may not always find the perfect words to express what you mean to me, but please know that you are incredibly special.</p>
+        <p>I don't need a perfect story. I just want a thousand little moments, endless laughter, silly conversations and beautiful memories with you.</p>
+        <p>If life gave me a thousand chances to choose, I would find you in every single one.</p>
+        <p>Today, tomorrow, and in every universe.</p>
+        <p class="script signoff">I'm Yours, always. ❤️<br>Forever yours ❤️</p>
+      </article>
+    </section>
+
+    <section class="section constellation-section">
+      <div class="section-heading reveal"><p class="eyebrow">WRITTEN IN THE STARS</p><h2>If our love were<br><em>a constellation...</em></h2><p class="muted">Tap a star. The universe has a little message for you.</p></div>
+      <div class="constellation" id="constellation">
+        <svg viewBox="0 0 600 360" role="img" aria-label="A heart-shaped constellation">
+          <path d="M300 305 C245 260 95 170 145 88 C190 15 275 66 300 125 C340 54 435 25 480 100 C535 190 365 275 300 305Z" fill="none" stroke="rgba(255,105,180,.35)" stroke-width="1.5" stroke-dasharray="4 9"/>
+          <path d="M145 88 L230 130 L300 125 L385 115 L480 100 M230 130 L255 220 L300 305 L355 215 L385 115" fill="none" stroke="rgba(199,146,255,.55)" stroke-width="1.4"/>
+        </svg>
+        <button class="const-star c1" data-message="You make my world brighter.">✦</button><button class="const-star c2" data-message="Every road feels beautiful when it leads to you.">✦</button>
+        <button class="const-star c3" data-message="My favourite place is wherever you are.">✦</button><button class="const-star c4" data-message="You are my once-in-a-lifetime feeling.">✦</button>
+        <button class="const-star c5" data-message="In every universe, I would still find you.">✦</button>
+        <div class="star-message" id="starMessage" aria-live="polite">♡ Choose a star to reveal a message ♡</div>
+      </div>
+    </section>
+
+    <section class="section time-section">
+      <div class="section-heading reveal"><p class="eyebrow">EVERY SECOND IS A GIFT</p><h2>Not just today.<br><em>Every tomorrow.</em> ❤️</h2></div>
+      <div class="time-card"><p class="muted">A little reminder that time with you is precious</p><div class="time-units"><div><strong id="days">∞</strong><span>DAYS</span></div><div><strong id="hours">♡</strong><span>HOURS</span></div><div><strong id="minutes">♡</strong><span>MINUTES</span></div><div><strong id="seconds">♡</strong><span>SECONDS</span></div></div><p id="timeNote">Our forever doesn't need a starting date. It starts every time we choose each other.</p></div>
+      <p class="time-quote">And no matter how many days pass,<br><em>my favourite person will always be you.</em></p>
+    </section>
+
+    <section class="section final-section" id="forever">
+      <div class="final-glow"></div><p class="eyebrow">ONE LAST LITTLE QUESTION</p>
+      <h2>After all the stars, all the galaxies,<br>and all the possibilities...</h2>
+      <p class="final-question">Will you stay in my little universe forever? ❤️</p>
+      <button class="yes-button" id="yesBtn">A MILLION TIMES YES ❤️</button>
+      <div class="final-reveal" id="finalReveal" aria-live="polite"><h3>YOU ARE MY FOREVER<br>FAVOURITE PERSON ❤️</h3><p>In this universe, in every universe,<br>I would still choose <em>YOU.</em></p></div>
+    </section>
+    <footer>Made with infinite love, just for you. <span>♥</span><small>YOU & ME — OUR LITTLE UNIVERSE</small></footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button id="lightboxClose" aria-label="Close image">×</button><img id="lightboxImage" alt="Selected memory"></div>
+  <audio id="loveMusic" src="assets/romantic_music.mp3" preload="none" loop></audio>
+</body>
+</html>
